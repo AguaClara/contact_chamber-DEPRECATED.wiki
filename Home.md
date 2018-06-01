@@ -4,7 +4,7 @@ The Spring 2018 Contact Chamber subteam will be researching the effects of using
 
 ***
 
-The introduction of coagulant into turbid water causes collisions of suspended solids particles with coagulant nanoparticles, which promotes the growth of flocs. However, a large portion of the coagulant dose adheres to pipe walls rather than influent particles, requiring a higher than necessary coagulant dose to account for this effect. In order to minimize coagulant wastage, an apparatus called the contact chamber was fabricated to increase collisions between influent particles and coagulant. The performance of the contact chamber was analyzed by comparing influent and effluent turbidity in experiments with and without a contact chamber. 
+When coagulant is introduced to turbid water, coagulant nanoparticles attach to suspended solids in the water. As more collisions occur, these particles continue to adhere to each other, promoting the growth of flocs. However, a substantial portion of the coagulant dose adheres to the flocculator walls rather than influent particles, requiring a higher than necessary coagulant dose to compensate for this effect. In order to minimize the amount of coagulant wasted, an apparatus called the contact chamber was fabricated to increase the probability of collisions between the influent particles and coagulant by increasing residence time. The Spring 2018 Contact Chamber team analyzed the performance of the newly redesigned contact chamber by analyzing the headloss across the flocculator with and without the contact chamber. A lower increase in headloss indicates that less coagulant is adhering to the flocculator walls, as coagulant buildup causes a reduced pipe diameter.
 
 ## Current Members
 * Cheer Tsang (ct542@cornell.edu)
